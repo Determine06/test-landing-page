@@ -1,0 +1,6 @@
+{
+  "name": "LeadNest AI",
+  "description": "AI-powered B2B lead generation and outreach personalization platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
