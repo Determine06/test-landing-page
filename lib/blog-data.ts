@@ -109,5 +109,48 @@ export const BLOG_POSTS: BlogPost[] = [
         The outbound equation is simple. Better research leads to higher relevance, which leads to better deliverability and higher response rates. With LeadNest AI, founders can launch a fully customized, highly compliant, intent-triggered campaign in under 10 minutes—letting them focus on what they do best: building amazing products and demoing to eager buyers.
       </p>
     `
+  },
+  {
+    id: "2",
+    slug: "tavyn-test-blog-my-google-ai-studio-app",
+    title: "Tavyn test blog for My Google AI Studio App",
+    excerpt: "A Tavyn-generated test blog post to validate that the detected blog integration profile writes and renders content in the correct repository location.",
+    category: "Technical Guides",
+    date: "July 2, 2026",
+    readingTime: "2 min read",
+    author: {
+      name: "Marcus Sterling",
+      role: "Co-Founder & CEO, LeadNest AI",
+      avatar: "bg-indigo-600 text-white"
+    },
+    tags: ["Tavyn", "Integration Test", "Repository Check", "Google AI Studio"],
+    content: `
+      <p class="lead text-lg text-gray-600 mb-6">
+        This is a Tavyn-generated test blog post for <code>My Google AI Studio App</code>.
+      </p>
+
+      <h2 class="text-2xl font-bold text-gray-950 mt-8 mb-4">Why this PR exists</h2>
+      <ul class="list-disc pl-6 mb-6 space-y-2 text-gray-700">
+        <li>Validate that Tavyn can write a blog post into the repository correctly.</li>
+        <li>Confirm that the detected blog integration profile matches the repo structure.</li>
+        <li>Verify that branch creation, commits, pushes, and pull request creation all work end to end.</li>
+      </ul>
+
+      <h2 class="text-2xl font-bold text-gray-950 mt-8 mb-4">Repo connection check</h2>
+      <p class="mb-4">
+        If this content appears in the correct location and renders correctly, the Tavyn integration is ready for real blog generation.
+      </p>
+
+      <h2 class="text-2xl font-bold text-gray-950 mt-8 mb-4">Site reference</h2>
+      <ul class="list-disc pl-6 mb-6 space-y-2 text-gray-700">
+        <li>Site URL: test-landing-page-ecru-vercel-app</li>
+        <li>Generated at: 2026-07-02</li>
+      </ul>
+
+      <h2 class="text-2xl font-bold text-gray-950 mt-8 mb-4">Next step</h2>
+      <p class="mb-6">
+        Review this PR in GitHub. If the repo placement or formatting is wrong, reject it in Tavyn so an admin can inspect the integration profile and repository setup.
+      </p>
+    `
   }
 ];
